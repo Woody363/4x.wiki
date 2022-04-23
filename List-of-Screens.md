@@ -9,4 +9,4 @@ Overview
 
 each of thr above should be made a seerate page on the wiki later
 
-allbackgrounds should be pink
+allbackgrounds should be green
