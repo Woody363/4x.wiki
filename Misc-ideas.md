@@ -31,3 +31,5 @@ player wiped out , can take over ai race?
 comeback mechanic, top player will be attacked more
 
 buiilind/ship/building score, how high should the the tech level/cost etc. also gives civilisation score when add up all abilities.
+
+could have options to capture ships/intel/technology during fights... for now we can leave it as an open ended option where the "fight screen" can modify other entries without much restriction. Will be a modular part of the game with anything from predetermined dice role to full 3d combat
